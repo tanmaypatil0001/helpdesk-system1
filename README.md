@@ -272,7 +272,6 @@ Application screenshots are stored in the `screenshots/` directory.
 
 ![Ticket Details](screenshots/ticket-details.png)
 
-**Live Demo:** Add your deployed application URL here, if available.
 
 ## AI Development Experience – Code0
 
